@@ -1,0 +1,46 @@
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Data files (optional: keep only small/cleaned data)
+data/raw/
+data/processed/
+outputs/
+plots/
+
+# Reports and notebooks outputs
+*.pdf
+*.xlsx
+*.csv
+*.png
+eda_report.txt
+
+# Environment and credentials
+.env
